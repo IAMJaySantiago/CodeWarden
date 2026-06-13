@@ -1,5 +1,5 @@
 ---
-name: code-baseline
+name: noodle-doctrine
 description: Apply this skill whenever writing, reviewing, or generating ANY code in Rust or Python — including small scripts, snippets, functions, or full projects. Enforces security-first standards (no hardcoded secrets, input validation, least privilege, explicit error handling, no eval, minimal dependencies) and elegance principles (minimal lines, no dead code, no unnecessary abstraction, readable variable names, fewest moving parts). After every code block, write a brief Security & Design Explainer. Use proactively even when not explicitly asked — if code is being written, this skill applies.
 ---
 

@@ -1,4 +1,4 @@
-# code-baseline
+# noodle-doctrine
 
 A Claude Code skill that enforces security-first, elegance-focused standards whenever you write Rust or Python.
 
@@ -24,9 +24,9 @@ After every code block, Claude writes a **Security & Design Explainer** — a sh
 ## Install
 
 ```bash
-mkdir -p ~/.claude/skills/code-baseline
-curl -sL https://raw.githubusercontent.com/r4m3nj33zu5/code-baseline/master/SKILL.md \
-  -o ~/.claude/skills/code-baseline/SKILL.md
+mkdir -p ~/.claude/skills/noodle-doctrine
+curl -sL https://raw.githubusercontent.com/r4m3nj33zu5/noodle-doctrine/master/SKILL.md \
+  -o ~/.claude/skills/noodle-doctrine/SKILL.md
 ```
 
 Claude Code picks it up automatically on next launch.
@@ -38,4 +38,4 @@ Claude Code picks it up automatically on next launch.
 
 ## Usage
 
-The skill is applied automatically whenever Claude writes, reviews, or generates code in either language — no explicit invocation needed. You can also trigger it manually with `/code-baseline`.
+The skill is applied automatically whenever Claude writes, reviews, or generates code in either language — no explicit invocation needed. You can also trigger it manually with `/noodle-doctrine`.
