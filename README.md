@@ -25,7 +25,7 @@ After every code block, Claude writes a **Security & Design Explainer** — a sh
 
 ```bash
 mkdir -p ~/.claude/skills/CodeWarden
-curl -sL https://raw.githubusercontent.com/r4m3nj33zu5/CodeWarden/master/SKILL.md \
+curl -sL https://raw.githubusercontent.com/IAMJaySantiago/CodeWarden/master/SKILL.md \
   -o ~/.claude/skills/CodeWarden/SKILL.md
 ```
 
